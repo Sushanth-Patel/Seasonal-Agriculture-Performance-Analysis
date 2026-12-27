@@ -1,6 +1,6 @@
-﻿# ðŸŒ¾ Seasonal Agriculture Performance Analysis
+# 🌾 Seasonal Agriculture Performance Analysis
 
-## ðŸ“Œ Overview
+## 📌 Overview
 
 Seasonal Agriculture Performance Analysis is a data analytics project that examines how agricultural performance varies across different seasons, regions, crops, farming practices, environmental conditions, and resource usage.
 
@@ -10,7 +10,7 @@ The main focus is to identify meaningful seasonal patterns, trends, relationship
 
 ---
 
-## ðŸŽ¯ Objectives
+## 🎯 Objectives
 
 - Explore and understand the agricultural dataset.
 - Clean and prepare the data for analysis.
@@ -25,7 +25,7 @@ The main focus is to identify meaningful seasonal patterns, trends, relationship
 
 ---
 
-## ðŸ“Š Dataset
+## 📊 Dataset
 
 The dataset contains **4,000 agricultural records** with **28 attributes** covering:
 
@@ -55,7 +55,7 @@ The dataset contains **4,000 agricultural records** with **28 attributes** cover
 
 ---
 
-## ðŸ› ï¸ Technologies Used
+## 🛠️ Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -70,7 +70,7 @@ The dataset contains **4,000 agricultural records** with **28 attributes** cover
 
 ---
 
-## â–¶ï¸ How to Run the Project
+## ▶️ How to Run the Project
 
 ### 1. Clone the repository
 
