@@ -1,6 +1,6 @@
-# 🌾 Seasonal Agriculture Performance Analysis
+﻿# ðŸŒ¾ Seasonal Agriculture Performance Analysis
 
-## 📌 Overview
+## ðŸ“Œ Overview
 
 Seasonal Agriculture Performance Analysis is a data analytics project that examines how agricultural performance varies across different seasons, regions, crops, farming practices, environmental conditions, and resource usage.
 
@@ -10,7 +10,7 @@ The main focus is to identify meaningful seasonal patterns, trends, relationship
 
 ---
 
-## 🎯 Objectives
+## ðŸŽ¯ Objectives
 
 - Explore and understand the agricultural dataset.
 - Clean and prepare the data for analysis.
@@ -25,7 +25,7 @@ The main focus is to identify meaningful seasonal patterns, trends, relationship
 
 ---
 
-## 📊 Dataset
+## ðŸ“Š Dataset
 
 The dataset contains **4,000 agricultural records** with **28 attributes** covering:
 
@@ -55,7 +55,7 @@ The dataset contains **4,000 agricultural records** with **28 attributes** cover
 
 ---
 
-## 🛠️ Technologies Used
+## ðŸ› ï¸ Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -70,13 +70,13 @@ The dataset contains **4,000 agricultural records** with **28 attributes** cover
 
 ---
 
-## ▶️ How to Run the Project
+## â–¶ï¸ How to Run the Project
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/AswiniKumar55/-Seasonal-Agriculture-Performance-Analysis-.git
-cd -Seasonal-Agriculture-Performance-Analysis-
+git clone https://github.com/Sushanth-Patel/Seasonal-Agriculture-Performance-Analysis.git
+cd Seasonal-Agriculture-Performance-Analysis
 ```
 
 ### 2. Install the required libraries
@@ -100,9 +100,15 @@ Make sure the dataset is in the same directory as the notebook, then use:
 ```python
 import pandas as pd
 
-df = pd.read_csv("seasonal_agriculture_performance_dataset(1).csv")
+df = pd.read_csv("seasonal_agriculture_performance_dataset.csv")
 ```
 
 ### 5. Run the analysis
 
 Open the project notebook and **run all cells in sequence** to perform data cleaning, statistical analysis, visualizations, and generate the final results.
+
+---
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
